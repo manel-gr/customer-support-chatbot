@@ -1,0 +1,4 @@
+question_id,question,expected_status,reason
+Q13,How can I optimize the performance of my Python application for a specific workload?,CONFIDENT,The Python FAQ provides relevant general performance optimization recommendations.
+Q14,How do I debug a segmentation fault in a complex Python C extension?,UNCERTAIN,"The documentation explains faulthandler and segmentation faults, but does not guarantee a complete diagnosis of a complex C extension."
+Q15,How can I guarantee thread safety in a complex Python application using multiple external libraries?,UNCERTAIN,"The documentation covers threading and synchronization principles, but not the behavior of every external library."

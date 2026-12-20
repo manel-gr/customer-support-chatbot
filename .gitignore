@@ -1,0 +1,21 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Logs temporaires
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+evaluation/annotation_template.gsheet

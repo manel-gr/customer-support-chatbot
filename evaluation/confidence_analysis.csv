@@ -1,0 +1,13 @@
+question_id,question,in_scope,top1_score,top2_score,score_difference
+Q1,How do I handle exceptions in Python?,True,7.015138626098633,4.871312141418457,2.143826484680176
+Q2,How can I create a list using a list comprehension?,True,6.568882942199707,6.445957183837891,0.1229257583618164
+Q3,What is the difference between a list and a tuple?,True,7.5622124671936035,4.277914047241211,3.2842984199523926
+Q4,How do I define a class and create an object in Python?,True,6.515044689178467,5.695661544799805,0.8193831443786621
+Q5,How can I read and write files in Python?,True,5.225197792053223,2.828000068664551,2.397197723388672
+Q6,How can I create a custom exception in Python?,True,5.033977508544922,4.374705791473389,0.6592717170715332
+Q7,How do I install the latest version of a third-party Python package?,True,5.725907325744629,3.7103214263916016,2.0155858993530273
+Q8,How do I train a neural network using PyTorch?,False,-9.911733627319336,-10.33443546295166,0.4227018356323242
+Q9,How do I deploy a Django application on AWS?,False,-6.908724784851074,-8.970661163330078,2.061936378479004
+Q10,How can I configure replication in PostgreSQL?,False,-7.319375514984131,-9.725894927978516,2.4065194129943848
+Q11,How do I create a dashboard using Power BI?,False,-9.086535453796387,-10.331243515014648,1.2447080612182617
+Q12,How can I fix a graphics card driver problem on Windows?,False,-3.3120181560516357,-10.314992904663086,7.00297474861145

@@ -1,0 +1,159 @@
+[
+    {
+        "id": "Q1",
+        "question": "How do I handle exceptions in Python?",
+        "category": "exceptions",
+        "difficulty": "easy",
+        "expected_topics": [
+            "try",
+            "except",
+            "else",
+            "finally",
+            "raise"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q2",
+        "question": "How can I create a list using a list comprehension?",
+        "category": "lists",
+        "difficulty": "easy",
+        "expected_topics": [
+            "list comprehension",
+            "for",
+            "if",
+            "list"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q3",
+        "question": "What is the difference between a list and a tuple?",
+        "category": "data structures",
+        "difficulty": "medium",
+        "expected_topics": [
+            "list",
+            "tuple",
+            "mutable",
+            "immutable"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q4",
+        "question": "How do I define a class and create an object in Python?",
+        "category": "object oriented programming",
+        "difficulty": "medium",
+        "expected_topics": [
+            "class",
+            "object",
+            "instance",
+            "__init__"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q5",
+        "question": "How can I read and write files in Python?",
+        "category": "files",
+        "difficulty": "easy",
+        "expected_topics": [
+            "open",
+            "read",
+            "write",
+            "close",
+            "with"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q6",
+        "question": "How can I create a custom exception in Python?",
+        "category": "exceptions",
+        "difficulty": "advanced",
+        "expected_topics": [
+            "custom exception",
+            "Exception",
+            "class",
+            "raise"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q7",
+        "question": "How do I install the latest version of a third-party Python package?",
+        "category": "packages",
+        "difficulty": "medium",
+        "expected_topics": [
+            "pip",
+            "install packages",
+            "latest version",
+            "Python Package Index"
+        ],
+        "in_scope": true
+    },
+    {
+        "id": "Q8",
+        "question": "How do I train a neural network using PyTorch?",
+        "category": "external library",
+        "difficulty": "medium",
+        "expected_topics": [],
+        "in_scope": false
+    },
+    {
+        "id": "Q9",
+        "question": "How do I deploy a Django application on AWS?",
+        "category": "external framework and platform",
+        "difficulty": "advanced",
+        "expected_topics": [],
+        "in_scope": false
+    },
+    {
+        "id": "Q10",
+        "question": "How can I configure replication in PostgreSQL?",
+        "category": "database administration",
+        "difficulty": "advanced",
+        "expected_topics": [],
+        "in_scope": false
+    },
+    {
+        "id": "Q11",
+        "question": "How do I create a dashboard using Power BI?",
+        "category": "external software",
+        "difficulty": "medium",
+        "expected_topics": [],
+        "in_scope": false
+    },
+    {
+        "id": "Q12",
+        "question": "How can I fix a graphics card driver problem on Windows?",
+        "category": "hardware support",
+        "difficulty": "medium",
+        "expected_topics": [],
+        "in_scope": false
+    },
+    {
+        "id": "Q13",
+        "question": "How can I optimize the performance of my Python application for a specific workload?",
+        "category": "ambiguous performance question",
+        "difficulty": "advanced",
+        "expected_topics": [],
+        "in_scope": true
+    },
+    {
+        "id": "Q14",
+        "question": "How do I debug a segmentation fault in a complex Python C extension?",
+        "category": "specific C extension debugging",
+        "difficulty": "advanced",
+        "expected_topics": [],
+        "in_scope": true
+    },
+    {
+        "id": "Q15",
+        "question": "How can I guarantee thread safety in a complex Python application using multiple external libraries?",
+        "category": "complex concurrency question",
+        "difficulty": "advanced",
+        "expected_topics": [],
+        "in_scope": true
+    }
+]

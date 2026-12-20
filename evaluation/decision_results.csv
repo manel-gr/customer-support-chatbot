@@ -1,0 +1,16 @@
+question_id,predicted_status,expected_status,reason
+Q1,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q2,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q3,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q4,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q5,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q6,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q7,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q8,ESCALATE,ESCALATE,Question outside the documented scope.
+Q9,ESCALATE,ESCALATE,Question outside the documented scope.
+Q10,ESCALATE,ESCALATE,Question outside the documented scope.
+Q11,ESCALATE,ESCALATE,Question outside the documented scope.
+Q12,ESCALATE,ESCALATE,Question outside the documented scope.
+Q13,CONFIDENT,CONFIDENT,Retrieved passages provide sufficient initial support.
+Q14,UNCERTAIN,UNCERTAIN,Retrieved information is relevant but incomplete.
+Q15,UNCERTAIN,UNCERTAIN,Retrieved information is relevant but incomplete.
