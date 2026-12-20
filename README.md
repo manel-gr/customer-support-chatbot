@@ -118,6 +118,7 @@ project development and experimentation workflow.
 ## Author
 
 Manel Garmachi
+
 Ranim Cherif
 
 Academic Year: 2026–2027
